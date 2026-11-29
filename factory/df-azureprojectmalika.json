@@ -1,0 +1,16 @@
+{
+	"name": "df-azureprojectmalika",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6b42b163-2511-4d15-8c27-cbbc80fd86b6",
+		"tenantId": "095c9bac-369f-4f6c-bd45-ddd02554a990"
+	}
+}
