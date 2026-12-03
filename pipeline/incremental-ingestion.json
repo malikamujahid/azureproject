@@ -5,6 +5,8 @@
 			{
 				"name": "sourcedata",
 				"type": "Copy",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
@@ -58,7 +60,7 @@
 						"parameters": {
 							"container": "bronze",
 							"folder": "cdc",
-							"file": "cdc,json"
+							"file": "cdc.json"
 						}
 					},
 					"firstRowOnly": false
